@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Quick Password Generator</title>
+</head>
+<body style="font-family:sans-serif;text-align:center;margin-top:50px;">
+  <h2>Random Password Generator</h2>
+  <button onclick="generate()">Generate Password</button>
+  <p id="result" style="font-size:20px;margin-top:20px;"></p>
+
+  <script>
+    function generate() {
+      const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*()_+-=[]{}|;:,.<>?";
+      let pass = "";
+      for (let i = 0; i < 8; i++) {
+        pass += chars.charAt(Math.floor(Math.random() * chars.length));
+      }
+      document.getElementById("result").innerText = pass;
+    }
+  </script>
+</body>
+</html>
